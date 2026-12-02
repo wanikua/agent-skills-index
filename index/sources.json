@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "generated_at": "2026-09-24T09:51:19.472831+00:00",
   "description": "Skill Atlas — Repository and source catalog. Early preview: sources are being registered.",
-  "total_repositories": 36,
+  "total_repositories": 41,
   "repositories": [
     {
       "id": "anthropic-skills",
@@ -560,6 +560,81 @@
       "verified": false,
       "include_patterns": [],
       "notes": "Pattern: link list: harvest upstream GitHub links from README only | Curated policy: discovery-only | Eligible: n/a"
+    },
+    {
+      "id": "denote-ad-library-search",
+      "url": "https://github.com/denote-developer/ad-library-search",
+      "owner_type": "vendor",
+      "tier": 1,
+      "status": "active",
+      "added_at": "2026-12-02T08:17:31.664158+00:00",
+      "last_crawled_commit": null,
+      "last_crawled_at": null,
+      "verified": false,
+      "include_patterns": [
+        "SKILL.md"
+      ],
+      "notes": "Cross-category keyword search across game, utility app and ecommerce ads. Author: Denote. Requires a personal Denote API key, with access governed by account plan. Source pointer only. GitHub license: unspecified. Tags: advertising, creative-research."
+    },
+    {
+      "id": "denote-mobile-game-ad-library-search",
+      "url": "https://github.com/denote-developer/mobile-game-ad-library-search",
+      "owner_type": "vendor",
+      "tier": 1,
+      "status": "active",
+      "added_at": "2026-12-02T08:17:31.664158+00:00",
+      "last_crawled_commit": null,
+      "last_crawled_at": null,
+      "verified": false,
+      "include_patterns": [
+        "SKILL.md"
+      ],
+      "notes": "Keyword search focused on mobile game creatives. Author: Denote. Requires a personal Denote API key, with access governed by account plan. Source pointer only. GitHub license: unspecified. Tags: advertising, creative-research."
+    },
+    {
+      "id": "denote-mobile-tools-ad-library-search",
+      "url": "https://github.com/denote-developer/mobile-tools-ad-library-search",
+      "owner_type": "vendor",
+      "tier": 1,
+      "status": "active",
+      "added_at": "2026-12-02T08:17:31.664158+00:00",
+      "last_crawled_commit": null,
+      "last_crawled_at": null,
+      "verified": false,
+      "include_patterns": [
+        "SKILL.md"
+      ],
+      "notes": "Keyword search focused on mobile utility app creatives. Author: Denote. Requires a personal Denote API key, with access governed by account plan. Source pointer only. GitHub license: unspecified. Tags: advertising, creative-research."
+    },
+    {
+      "id": "denote-ecommerce-ad-library-search",
+      "url": "https://github.com/denote-developer/ecommerce-ad-library-search",
+      "owner_type": "vendor",
+      "tier": 1,
+      "status": "active",
+      "added_at": "2026-12-02T08:17:31.664158+00:00",
+      "last_crawled_commit": null,
+      "last_crawled_at": null,
+      "verified": false,
+      "include_patterns": [
+        "SKILL.md"
+      ],
+      "notes": "Keyword search focused on ecommerce creatives. Author: Denote. Requires a personal Denote API key, with access governed by account plan. Source pointer only. GitHub license: unspecified. Tags: advertising, creative-research."
+    },
+    {
+      "id": "denote-top-ads",
+      "url": "https://github.com/denote-developer/denote-top-ads",
+      "owner_type": "vendor",
+      "tier": 1,
+      "status": "active",
+      "added_at": "2026-12-02T08:17:31.664158+00:00",
+      "last_crawled_commit": null,
+      "last_crawled_at": null,
+      "verified": false,
+      "include_patterns": [
+        "SKILL.md"
+      ],
+      "notes": "Weekly trending, rising and new game and app creatives. Author: Denote. Requires a personal Denote API key, with access governed by account plan. Source pointer only. GitHub license: unspecified. Tags: advertising, creative-research."
     }
   ]
 }
